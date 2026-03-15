@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siva & Nikhil Wedding</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="passwordOverlay" class="overlay hidden">
+  <div class="glass card">
+    <p class="eyebrow">Private wedding story</p>
+    <h1 id="passwordTitle"></h1>
+    <p class="muted">Enter password to continue</p>
+    <input id="passwordInput" type="password" placeholder="Password">
+    <button id="passwordButton" class="button">Enter</button>
+    <p id="passwordError" class="error"></p>
+  </div>
+</div>
+
+<div id="petalLayer" class="petal-layer"></div>
+
+<div class="music-toggle-wrap">
+  <button id="musicToggle" class="music-toggle">♪ Music On</button>
+  <audio id="bgMusic" loop></audio>
+</div>
+
+<header class="hero">
+  <div class="hero-slides" id="heroSlides"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-copy glass">
+    <p class="eyebrow">Ultra Luxury Wedding Film</p>
+    <h1 id="heroTitle"></h1>
+    <p id="heroDate" class="hero-date"></p>
+    <p id="heroSubtitle" class="hero-subtitle"></p>
+    <div class="hero-actions">
+      <button class="button" id="openTrailer">Play Trailer</button>
+      <a class="button secondary" href="#timeline">Begin Our Story</a>
+    </div>
+  </div>
+</header>
+
+<div id="trailerModal" class="modal hidden">
+  <div class="modal-card">
+    <button class="close" id="closeTrailer">✕</button>
+    <iframe id="trailerFrame" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+  </div>
+</div>
+
+<main>
+  <section id="timeline" class="section glass">
+    <p class="eyebrow">Our Journey</p>
+    <h2>From promise to forever</h2>
+    <div class="timeline-grid">
+      <article><span></span><h3>Engagement</h3><p>The beginning of forever</p></article>
+      <article><span></span><h3>Haldi</h3><p>Joy, marigolds, colour, and family</p></article>
+      <article><span></span><h3>Pelli Kuthuru</h3><p>Telugu bridal grace and blessings</p></article>
+      <article><span></span><h3>Wedding</h3><p>Faith, vows, and timeless love</p></article>
+      <article><span></span><h3>Reception</h3><p>Celebrating with everyone we love</p></article>
+    </div>
+  </section>
+
+  <section id="engagementSection" class="section theme-engagement"></section>
+  <section id="haldiSection" class="section theme-haldi"></section>
+  <section id="pelliSection" class="section theme-pelli"></section>
+  <section id="weddingSection" class="section theme-wedding"></section>
+  <section id="receptionSection" class="section theme-reception"></section>
+
+  <section class="section glass">
+    <p class="eyebrow">Wedding Map</p>
+    <h2>Moments that shaped our celebration</h2>
+    <div class="map-grid">
+      <article class="glass mini-card"><h3>Engagement</h3><p>A promise, a smile, and the start of forever.</p></article>
+      <article class="glass mini-card"><h3>Haldi</h3><p>Golden warmth, laughter, and sunshine.</p></article>
+      <article class="glass mini-card"><h3>Pelli Kuthuru</h3><p>Tradition, elegance, and family blessings.</p></article>
+      <article class="glass mini-card"><h3>Wedding</h3><p>The sacred heart of the story.</p></article>
+      <article class="glass mini-card"><h3>Reception</h3><p>An evening of glamour, joy, and love.</p></article>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="glass closing-card">
+      <p class="eyebrow">With Love</p>
+      <h2>Thank you to our family and friends</h2>
+      <p>With grateful hearts we thank everyone who made our wedding so special and unforgettable. Your love, presence, and blessings mean the world to us.</p>
+      <p id="closingSignature" class="signature"></p>
+    </div>
+  </section>
+</main>
+
+<div id="lightbox" class="lightbox hidden">
+  <button id="closeLightbox" class="close lb-close">✕</button>
+  <button id="prevLightbox" class="lb-nav prev">‹</button>
+  <div id="lightboxContent" class="lightbox-content"></div>
+  <button id="nextLightbox" class="lb-nav next">›</button>
+</div>
+
+<script src="media.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
